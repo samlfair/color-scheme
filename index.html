@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>HTML 5 Boilerplate</title>
+  <script src="./node_modules/@davepagurek/bezier-path/build/bezier-path.min.js"></script>
+  <!-- <link rel="stylesheet" href="style.css"> -->
+  <style>
+    body {
+      display: flex;
+      flex-wrap: wrap;
+    }
+
+    div {
+      flex: 100%;
+      background: oklch(from currentColor l c h);
+      height: 5em;
+      padding: 1em;
+    }
+
+    div:before {
+      color: oklch(from currentColor var(--dark) c var(--secondary));
+      content: "Alpha";
+      font-size: 2em;
+      font-weight: bold;
+      font-family: sans-serif;
+    }
+
+    div:after {
+      color: oklch(from currentColor var(--dark) c var(--tertiary));
+      display: block;
+      content: "Lorem ipsum dolor sit amet.";
+      font-size: 1em;
+      font-family: sans-serif;
+    }
+
+    div:nth-of-type(4)~div {
+      background: oklch(from currentColor l c h);
+
+      &:before {
+        color: oklch(from currentColor var(--dark) c h);
+      }
+    }
+
+    div:nth-of-type(1) {
+      flex: 80%;
+    }
+
+    div:nth-of-type(2) {
+      flex: 20%;
+
+      &:before {
+        color: oklch(from currentColor var(--dark) c var(--tertiary));
+        content: "Omega";
+        font-size: 1.2em;
+        font-weight: bold;
+        font-family: sans-serif;
+      }
+    }
+
+    div:nth-of-type(3) {
+      flex: 100%;
+      height: 2em;
+
+      &:after,
+      &:before {
+        content: "";
+      }
+    }
+
+    div:nth-of-type(4) {
+      flex: 100%;
+      height: 0.6em;
+      padding: 0;
+      margin-bottom: 4em;
+
+      &:after,
+      &:before {
+        content: "";
+      }
+    }
+
+    div:nth-of-type(5) {
+      --message: "Success";
+    }
+
+    div:nth-of-type(5) {
+      --message: "Info";
+    }
+
+    div:nth-of-type(5) {
+      --message: "Warning";
+    }
+
+    div:nth-of-type(5) {
+      --message: "Danger";
+    }
+  </style>
+</head>
+
+<body>
+  <!-- <canvas width="800" height="800"></canvas> -->
+  <script src="./index.js"></script>
+</body>
+
+</html>
